@@ -1,6 +1,6 @@
 # Oleksandr Khrystenko
 
-Shopify architect and tech lead. I build apps, checkout logic and themes for online stores.
+Senior web developer and team lead. I build Shopify apps, checkout logic and themes for online stores.
 
 ## Shopify apps
 
